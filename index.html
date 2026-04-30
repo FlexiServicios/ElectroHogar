@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ElectroHogar — Electrodomésticos con Garantía</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">Electro<strong>Hogar</strong></span>
+      </div>
+
+      <div class="nav-search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Buscar productos..." />
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#refrigeracion">Heladeras</a></li>
+        <li><a href="#lavado">Lavarropas</a></li>
+        <li><a href="#cocina">Cocina</a></li>
+        <li><a href="#limpieza">Limpieza</a></li>
+        <li><a href="#climatizacion">Clima</a></li>
+      </ul>
+
+      <button class="nav-whatsapp" onclick="openWhatsApp('¡Hola! Quiero consultar por sus productos.')">
+        <i class="fa-brands fa-whatsapp"></i> Contactar
+      </button>
+
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#refrigeracion" onclick="closeMobileMenu()">Heladeras</a></li>
+        <li><a href="#lavado" onclick="closeMobileMenu()">Lavarropas</a></li>
+        <li><a href="#cocina" onclick="closeMobileMenu()">Cocina</a></li>
+        <li><a href="#limpieza" onclick="closeMobileMenu()">Limpieza</a></li>
+        <li><a href="#climatizacion" onclick="closeMobileMenu()">Clima</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-shape shape1"></div>
+    <div class="hero-bg-shape shape2"></div>
+    <div class="hero-content">
+      <span class="hero-tag">🔥 Precios sin competencia</span>
+      <h1 class="hero-title">Tu hogar,<br/><em>mejor equipado</em></h1>
+      <p class="hero-sub">Heladeras, lavarropas, aires y más — con garantía oficial, envíos a todo el país y cuotas sin interés.</p>
+      <div class="hero-ctas">
+        <a href="#productos" class="btn-primary">Ver todas las ofertas</a>
+        <button class="btn-ghost" onclick="openWhatsApp('¡Hola! Quiero asesoramiento personalizado.')">
+          <i class="fa-brands fa-whatsapp"></i> Hablar con un asesor
+        </button>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-float card-f1">
+        <i class="fa-solid fa-wind"></i>
+        <span>Aire Acond.<br/><strong>$616.654</strong></span>
+      </div>
+      <div class="hero-card-float card-f2">
+        <i class="fa-solid fa-snowflake"></i>
+        <span>Heladera S×S<br/><strong>$1.334.409</strong></span>
+      </div>
+      <div class="hero-card-float card-f3">
+        <span class="tag-promo">12 cuotas sin interés</span>
+      </div>
+      <div class="hero-appliance">🏠</div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="trust-bar">
+    <div class="trust-container">
+      <div class="trust-item">
+        <i class="fa-solid fa-truck-fast"></i>
+        <div>
+          <strong>Envíos a todo el país</strong>
+          <span>Coordina tu entrega</span>
+        </div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <i class="fa-solid fa-shield-halved"></i>
+        <div>
+          <strong>Garantía oficial</strong>
+          <span>Respaldo de fábrica</span>
+        </div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <i class="fa-solid fa-credit-card"></i>
+        <div>
+          <strong>Cuotas sin interés</strong>
+          <span>Hasta 12 cuotas</span>
+        </div>
+      </div>
+      <div class="trust-divider"></div>
+      <div class="trust-item">
+        <i class="fa-brands fa-whatsapp"></i>
+        <div>
+          <strong>Atención directa</strong>
+          <span>Respondemos al instante</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: REFRIGERACIÓN -->
+  <section class="product-section" id="refrigeracion">
+    <div class="section-header">
+      <div class="section-tag">❄️ Refrigeración</div>
+      <h2>Heladeras & Freezers</h2>
+      <p>No frost, cíclicas y side by side con la mejor tecnología</p>
+    </div>
+    <div class="products-grid" id="gridRefrigeracion">
+      <div class="product-card" data-name="Freezer Vertical No Frost 230L" data-price="1077583" data-icon="🧊">
+        <div class="card-icon-wrap"><span>🧊</span></div>
+        <div class="card-badge">No Frost</div>
+        <h3>Freezer Vertical No Frost 230L</h3>
+        <div class="card-price">$1.077.583</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa el Freezer Vertical No Frost 230L a $1.077.583. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card" data-name="Heladera Cíclica Top Mount 240L Silver" data-price="511680" data-icon="🔵">
+        <div class="card-icon-wrap"><span>🔵</span></div>
+        <h3>Heladera Cíclica Top Mount 240L Silver</h3>
+        <div class="card-price">$511.680</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Heladera Cíclica Top Mount 240L Silver a $511.680. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card" data-name="Heladera Cíclica Top Mount 295L Blanca" data-price="543753" data-icon="⬜">
+        <div class="card-icon-wrap"><span>⬜</span></div>
+        <h3>Heladera Cíclica Top Mount 295L Blanca</h3>
+        <div class="card-price">$543.753</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Heladera Cíclica Top Mount 295L Blanca a $543.753. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card featured" data-name="Heladera No Frost Inverter Top Mount 264L" data-price="617723" data-icon="⚡">
+        <div class="card-icon-wrap"><span>⚡</span></div>
+        <div class="card-badge featured-badge">Inverter</div>
+        <h3>Heladera No Frost Inverter Top Mount 264L</h3>
+        <div class="card-price">$617.723</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Heladera No Frost Inverter Top Mount 264L a $617.723. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card" data-name="Heladera No Frost Inverter Top Mount 264L" data-price="583404" data-icon="⚡">
+        <div class="card-icon-wrap"><span>⚡</span></div>
+        <div class="card-badge">Inverter</div>
+        <h3>Heladera No Frost Inverter Top Mount 264L</h3>
+        <div class="card-price">$583.404</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Heladera No Frost Inverter Top Mount 264L a $583.404. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card featured" data-name="Heladera No Frost Inverter Top Mount 470L" data-price="1008823" data-icon="🏆">
+        <div class="card-icon-wrap"><span>🏆</span></div>
+        <div class="card-badge featured-badge">Gran Capacidad</div>
+        <h3>Heladera No Frost Inverter Top Mount 470L</h3>
+        <div class="card-price">$1.008.823</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Heladera No Frost Inverter Top Mount 470L a $1.008.823. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card featured" data-name="Heladera No Frost Inverter Side by Side 510L" data-price="1334409" data-icon="👑">
+        <div class="card-icon-wrap"><span>👑</span></div>
+        <div class="card-badge featured-badge">Side by Side</div>
+        <h3>Heladera No Frost Inverter Side by Side 510L</h3>
+        <div class="card-price">$1.334.409</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Heladera No Frost Inverter Side by Side 510L a $1.334.409. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: LAVADO -->
+  <section class="product-section alt-bg" id="lavado">
+    <div class="section-header">
+      <div class="section-tag">🫧 Lavado</div>
+      <h2>Lavarropas & Lavavajillas</h2>
+      <p>Tecnología Inverter para mayor eficiencia y menor consumo</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>🌀</span></div>
+        <h3>Lavarropas 6 KG Titanium</h3>
+        <div class="card-price">$513.522</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa el Lavarropas 6KG Titanium a $513.522. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>🌀</span></div>
+        <h3>Lavarropas 6 KG Blanco</h3>
+        <div class="card-price">$495.382</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa el Lavarropas 6KG Blanco a $495.382. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card featured">
+        <div class="card-icon-wrap"><span>⚡</span></div>
+        <div class="card-badge featured-badge">Inverter + WiFi</div>
+        <h3>Lavarropas Lunar Inverter 8KG Titanium WiFi</h3>
+        <div class="card-price">$644.892</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa el Lavarropas Lunar Inverter 8KG Titanium WiFi a $644.892. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card featured">
+        <div class="card-icon-wrap"><span>⚡</span></div>
+        <div class="card-badge featured-badge">Inverter + WiFi</div>
+        <h3>Lavarropas Lunar Inverter 10.5KG Titanium WiFi</h3>
+        <div class="card-price">$728.662</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa el Lavarropas Lunar Inverter 10.5KG Titanium WiFi a $728.662. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>🍽️</span></div>
+        <h3>Lavavajillas Silver 12 Cubiertos</h3>
+        <div class="card-price">$550.480</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa el Lavavajillas Silver 12 Cubiertos a $550.480. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card featured">
+        <div class="card-icon-wrap"><span>🍽️</span></div>
+        <div class="card-badge featured-badge">Inox</div>
+        <h3>Lavavajillas Inox 14 Cubiertos</h3>
+        <div class="card-price">$800.698</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa el Lavavajillas Inox 14 Cubiertos a $800.698. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: LIMPIEZA -->
+  <section class="product-section" id="limpieza">
+    <div class="section-header">
+      <div class="section-tag">🧹 Limpieza</div>
+      <h2>Aspiradoras</h2>
+      <p>Desde robots inteligentes hasta modelos compactos para cada necesidad</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card featured">
+        <div class="card-icon-wrap"><span>🤖</span></div>
+        <div class="card-badge featured-badge">Robot + Láser</div>
+        <h3>Aspiradora Robot Laser Smart Trapeadora</h3>
+        <div class="card-price">$633.844</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Aspiradora Robot Laser Smart a $633.844. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>💨</span></div>
+        <h3>Aspiradora S/Bolsa 1400W Blue</h3>
+        <div class="card-price">$115.016</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Aspiradora Sin Bolsa 1400W Blue a $115.016. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>💨</span></div>
+        <h3>Aspiradora S/Bolsa 2000W Flat Blue</h3>
+        <div class="card-price">$152.869</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Aspiradora Sin Bolsa 2000W Flat Blue a $152.869. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card featured">
+        <div class="card-icon-wrap"><span>🔋</span></div>
+        <div class="card-badge featured-badge">Inalámbrica</div>
+        <h3>Aspiradora Stick Inalámbrica 2 en 1</h3>
+        <div class="card-price">$185.627</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Aspiradora Stick Inalámbrica 2 en 1 a $185.627. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: CLIMATIZACIÓN -->
+  <section class="product-section alt-bg" id="climatizacion">
+    <div class="section-header">
+      <div class="section-tag">🌬️ Climatización</div>
+      <h2>Aire & Ventilación</h2>
+      <p>Mantené la temperatura ideal en tu hogar todo el año</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card featured">
+        <div class="card-icon-wrap"><span>❄️</span></div>
+        <div class="card-badge featured-badge">2500 Frigorías</div>
+        <h3>Aire Acondicionado 2500 Frigorías</h3>
+        <div class="card-price">$616.654</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa el Aire Acondicionado 2500 Frigorías a $616.654. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>🌀</span></div>
+        <h3>Ventilador de Pie Blanco</h3>
+        <div class="card-price">$116.310</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa el Ventilador de Pie Blanco a $116.310. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>🌀</span></div>
+        <h3>Ventilador de Pie Negro 20"</h3>
+        <div class="card-price">$78.891</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa el Ventilador de Pie Negro 20 pulgadas a $78.891. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: COCINA -->
+  <section class="product-section" id="cocina">
+    <div class="section-header">
+      <div class="section-tag">🍳 Cocina</div>
+      <h2>Electrodomésticos de Cocina</h2>
+      <p>Todo lo que necesitás para cocinar mejor cada día</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>🥗</span></div>
+        <h3>Air Fryer 4.5L</h3>
+        <div class="card-price">$66.721</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa el Air Fryer 4.5L a $66.721. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card featured">
+        <div class="card-icon-wrap"><span>🥗</span></div>
+        <div class="card-badge featured-badge">Smart Digital</div>
+        <h3>Air Fryer 11L Negra Smart Digital</h3>
+        <div class="card-price">$213.505</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa el Air Fryer 11L Smart Digital a $213.505. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card featured">
+        <div class="card-icon-wrap"><span>🔥</span></div>
+        <div class="card-badge featured-badge">Inducción</div>
+        <h3>Anafe Eléctrico Negro</h3>
+        <div class="card-price">$379.253</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa el Anafe Eléctrico Negro a $379.253. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>💨</span></div>
+        <h3>Campana Extractora de Humo Inox</h3>
+        <div class="card-price">$316.045</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Campana Extractora Inox a $316.045. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>📡</span></div>
+        <h3>Horno Microondas 25L Digital con Grill</h3>
+        <div class="card-price">$188.591</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa el Horno Microondas 25L Digital con Grill a $188.591. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>🔲</span></div>
+        <h3>Horno Eléctrico Grill 40L</h3>
+        <div class="card-price">$144.749</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa el Horno Eléctrico Grill 40L a $144.749. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>🫙</span></div>
+        <h3>Licuadora 800W Inox</h3>
+        <div class="card-price">$68.528</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Licuadora 800W Inox a $68.528. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>🫙</span></div>
+        <h3>Licuadora de Mano</h3>
+        <div class="card-price">$160.419</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Licuadora de Mano a $160.419. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>☕</span></div>
+        <h3>Cafetera 1.25L Negra</h3>
+        <div class="card-price">$40.271</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Cafetera 1.25L Negra a $40.271. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>☕</span></div>
+        <h3>Pava Eléctrica 1.7L Inox Digital</h3>
+        <div class="card-price">$150.956</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Pava Eléctrica 1.7L Inox Digital a $150.956. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>🍞</span></div>
+        <h3>Tostadora Eléctrica</h3>
+        <div class="card-price">$34.213</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Tostadora Eléctrica a $34.213. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>🍞</span></div>
+        <h3>Tostadora Eléctrica Negra</h3>
+        <div class="card-price">$130.146</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Tostadora Eléctrica Negra a $130.146. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+      <div class="product-card">
+        <div class="card-icon-wrap"><span>🥣</span></div>
+        <h3>Batidora de Mano Negra</h3>
+        <div class="card-price">$48.766</div>
+        <button class="btn-whatsapp" onclick="openWhatsApp('Hola! Me interesa la Batidora de Mano Negra a $48.766. ¿Tienen disponibilidad?')">
+          <i class="fa-brands fa-whatsapp"></i> Comprar por WhatsApp
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-content">
+      <h2>¿No encontrás lo que buscás?</h2>
+      <p>Escribinos por WhatsApp y te ayudamos a encontrar el electro ideal para tu hogar.</p>
+      <button class="btn-cta-big" onclick="openWhatsApp('¡Hola! Necesito ayuda para encontrar un electrodoméstico.')">
+        <i class="fa-brands fa-whatsapp"></i> Escribinos ahora
+      </button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="footer-logo">⚡ Electro<strong>Hogar</strong></div>
+        <p>Tu tienda de confianza para equipar el hogar. Productos con garantía oficial y atención personalizada.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://wa.me/5491160065713" aria-label="WhatsApp" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Categorías</h4>
+        <ul>
+          <li><a href="#refrigeracion">Heladeras & Freezers</a></li>
+          <li><a href="#lavado">Lavarropas & Lavavajillas</a></li>
+          <li><a href="#limpieza">Aspiradoras</a></li>
+          <li><a href="#climatizacion">Climatización</a></li>
+          <li><a href="#cocina">Electrodomésticos de Cocina</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <ul>
+          <li><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/5491160065713" target="_blank">11 6006-5713</a></li>
+          <li><i class="fa-solid fa-clock"></i> Lunes a Sábado, 9 a 19hs</li>
+          <li><i class="fa-solid fa-location-dot"></i> Buenos Aires, Argentina</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ElectroHogar. Todos los derechos reservados. Precios en pesos argentinos, sujetos a cambio sin previo aviso.</p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOTANTE -->
+  <a href="https://wa.me/5491160065713" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
